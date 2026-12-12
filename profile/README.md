@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/chopmark/.github/main/profile/assets/banner.webp" width="100%" alt="Chopmark. Your agent proposes. You approve the exact rows.">
+<p><img src="https://raw.githubusercontent.com/chopmark/.github/main/profile/assets/banner.webp" width="100%" alt="Chopmark. Your agent proposes. You approve the exact rows."></p>
 
-<br>
-
+<p>
 <img src="https://img.shields.io/badge/status-pre--release-8a3f6e?style=flat-square&labelColor=18181b" alt="Status: pre-release">
 <img src="https://img.shields.io/badge/licence-Apache--2.0-3f3f46?style=flat-square&labelColor=18181b" alt="Licence: Apache-2.0">
 <img src="https://img.shields.io/badge/built_with-Rust-3f3f46?style=flat-square&labelColor=18181b&logo=rust&logoColor=fafafa" alt="Built with Rust">
 <img src="https://img.shields.io/badge/Postgres-13+-3f3f46?style=flat-square&labelColor=18181b&logo=postgresql&logoColor=fafafa" alt="Postgres 13 or later">
 <img src="https://img.shields.io/badge/speaks-MCP-3f3f46?style=flat-square&labelColor=18181b&logo=modelcontextprotocol&logoColor=fafafa" alt="Speaks MCP">
 <img src="https://img.shields.io/badge/telemetry-none-3f3f46?style=flat-square&labelColor=18181b" alt="Telemetry: none">
+</p>
 
 </div>
 
