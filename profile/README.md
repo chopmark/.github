@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/chopmark/.github/main/profile/assets/banner.webp" width="100%" alt="Chopmark. Your agent proposes. You approve the exact rows.">
 
-<br><br>
+<br>
 
 <img src="https://img.shields.io/badge/status-pre--release-8a3f6e?style=flat-square&labelColor=18181b" alt="Status: pre-release">
 <img src="https://img.shields.io/badge/licence-Apache--2.0-3f3f46?style=flat-square&labelColor=18181b" alt="Licence: Apache-2.0">
@@ -23,7 +23,7 @@ Nothing is written until you approve.
 <br>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/chopmark/.github/main/profile/assets/review.webp" width="100%" alt="An agent proposes changing one customer's plan from free to pro. The review sheet shows the database, the table, the primary key, the agent's reason, and the cell before and after. The row in Postgres is still unchanged.">
+<img src="https://raw.githubusercontent.com/chopmark/.github/main/profile/assets/review-sheet.webp" width="100%" alt="An agent proposes changing one customer's plan from free to pro. The review sheet shows the database, the table, the primary key, the agent's reason, and the cell before and after. Nothing has been written.">
 <sub>Illustration with example data.</sub>
 </div>
 
