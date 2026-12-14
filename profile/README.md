@@ -3,12 +3,21 @@
 <p><img src="https://raw.githubusercontent.com/chopmark/.github/main/profile/assets/banner.webp" width="100%" alt="Chopmark. Your agent proposes. You approve the exact rows."></p>
 
 <p>
-<img src="https://img.shields.io/badge/status-pre--release-8a3f6e?style=flat-square&labelColor=18181b" alt="Status: pre-release">
+<a href="https://www.npmjs.com/package/chopmark"><img src="https://img.shields.io/npm/v/chopmark?style=flat-square&labelColor=18181b&label=npm" alt="npm version"></a>
+<img src="https://img.shields.io/badge/status-not_yet_reviewed_for_production-8a3f6e?style=flat-square&labelColor=18181b" alt="Status: not yet reviewed for production use">
 <img src="https://img.shields.io/badge/licence-Apache--2.0-3f3f46?style=flat-square&labelColor=18181b" alt="Licence: Apache-2.0">
 <img src="https://img.shields.io/badge/built_with-Rust-3f3f46?style=flat-square&labelColor=18181b&logo=rust&logoColor=fafafa" alt="Built with Rust">
 <img src="https://img.shields.io/badge/Postgres-13+-3f3f46?style=flat-square&labelColor=18181b&logo=postgresql&logoColor=fafafa" alt="Postgres 13 or later">
 <img src="https://img.shields.io/badge/speaks-MCP-3f3f46?style=flat-square&labelColor=18181b&logo=modelcontextprotocol&logoColor=fafafa" alt="Speaks MCP">
 <img src="https://img.shields.io/badge/telemetry-none-3f3f46?style=flat-square&labelColor=18181b" alt="Telemetry: none">
+</p>
+
+<p>
+<a href="https://chopmark.dev/"><b>chopmark.dev</b></a> ·
+<a href="https://chopmark.dev/docs/quick-start/">Quick start</a> ·
+<a href="https://chopmark.dev/docs/">Documentation</a> ·
+<a href="https://chopmark.dev/blog/">Blog</a> ·
+<a href="https://github.com/chopmark/chopmark">Source</a>
 </p>
 
 </div>
@@ -54,16 +63,21 @@ Nothing is written until you approve.
 
 ## Status
 
-**Pre-release.** The code is in private development and nothing is published yet. No packages, no binaries.
+**Version 0.2.0 is released.** It runs on macOS and Linux.
 
-It has been through several rounds of automated code review. It has not had a human security review, and it is not yet reviewed for production use. We will say so here when that changes.
+```sh
+npx chopmark init
+npx chopmark serve
+```
+
+It has had an automated security audit of its code. It has not had a human security review, and it is not yet reviewed for production use. We will say so here when that changes.
 
 | Repository | What it is | State |
 |:--|:--|:--|
-| `chopmark` | The server. One Rust binary. Apache-2.0. | Private until the first release |
+| [`chopmark`](https://github.com/chopmark/chopmark) | The server. One Rust binary. Apache-2.0. | Public. [Version 0.2.0](https://github.com/chopmark/chopmark/releases/tag/v0.2.0) |
 
 <br>
 
 <div align="center">
-<sub>Apache-2.0 · No telemetry · chopmark.dev opens with the first release</sub>
+<sub>Apache-2.0 · No telemetry · <a href="https://chopmark.dev/">chopmark.dev</a></sub>
 </div>
